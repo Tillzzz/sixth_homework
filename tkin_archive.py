@@ -4,6 +4,7 @@ import tkinter as tk
 from tkinter import Tk, filedialog, Entry, messagebox
 from multiprocessing import Process
 
+#Відображення шлях до папки
 def choose_folder(entry: Entry):
     folder_path = filedialog.askdirectory()
     if folder_path:
@@ -35,7 +36,7 @@ def archiving(entry: Entry):
             )
             processes.append(p)
             p.start()
-
+#Створення вікна
 def create_window():
     root = Tk()
     root.title("Archiver - Parallel ZIP")
